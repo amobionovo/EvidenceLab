@@ -1,0 +1,32 @@
+---
+title: "Hotspot ≠ Driver"
+subtitle: "EvidenceLab Lesson 12"
+toc: true
+---
+
+[All lessons](../lessons.qmd)
+
+[GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/12-hotspot-not-driver/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/12-hotspot-not-driver/EvidenceLab_12_Hotspot_vs_GWR_Colab_v4_GiStar_Executed.ipynb) · [Watch explainer](https://youtu.be/X31gBdI5FdI)
+
+![EvidenceLab #12 thumbnail](https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/12-hotspot-not-driver/assets/hotspot_thumbnail.jpg)
+
+Use a choropleth to describe spatial variation, Getis–Ord Gi* to test local clustering, and geographically weighted regression to estimate how associations vary by place.
+
+## Run it
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/12-hotspot-not-driver/EvidenceLab_12_Hotspot_vs_GWR_Colab_v4_GiStar_Executed.ipynb)
+
+Choose **Runtime → Run all**. The notebook generates the teaching data and retrieves public Natural Earth boundaries. It requires no data upload or account key.
+
+## See it
+
+![Hotspot ≠ Driver infographic](https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/12-hotspot-not-driver/assets/hotspot_infographic.png)
+
+- [Nigeria HIV spatial analysis](https://publichealth.jmir.org/2021/5/e19587/)
+- [Tanzania AIDS 2024 poster TUPED353](https://quantiuminsights.com/research.html)
+
+## Watch it
+
+[Watch the Lesson 12 explainer on YouTube](https://youtu.be/X31gBdI5FdI)
+
+[Previous lesson](11-lasso-variable-selection.qmd) · [Next lesson](13-no-data-not-no-risk.qmd) · [All lessons](../lessons.qmd)

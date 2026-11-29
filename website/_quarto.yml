@@ -3,6 +3,8 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
+    - lessons/*.qmd
+    - special-features/*.qmd
     - beyond-ai-hype/*.qmd
     - originals/the-ai-office/*.qmd
   resources:
@@ -20,6 +22,8 @@ website:
         text: Home
       - href: lessons.qmd
         text: Lessons
+      - href: special-features/index.qmd
+        text: Special Features
       - href: beyond-ai-hype/index.qmd
         text: Beyond the AI Hype
       - href: originals/the-ai-office/index.qmd

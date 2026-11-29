@@ -129,9 +129,18 @@ showStep(0);
     <p class="el-kicker">Featured lesson · 13</p>
     <h2 id="el-story-title">No Data ≠ No Risk</h2>
     <p>How do we interpret risk when surveillance data are sparse? Explore what empirical Bayesian kriging can estimate between observations and why the uncertainty matters.</p>
-    <p><a class="el-link" href="https://github.com/amobionovo/EvidenceLab/blob/main/lessons/13-no-data-not-no-risk/README.md">Read Lesson 13</a> · <a class="el-link" href="https://www.youtube.com/watch?v=vYiFLvz3ZhM">Watch the explainer on YouTube</a></p>
+    <p><a class="el-link" href="lessons/13-no-data-not-no-risk.html">Read Lesson 13</a> · <a class="el-link" href="https://www.youtube.com/watch?v=vYiFLvz3ZhM">Watch the explainer on YouTube</a></p>
   </div>
   <img src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/13-no-data-not-no-risk/assets/no_data_not_no_risk_thumbnail.jpg" alt="No Data ≠ No Risk, the EvidenceLab Lesson 13 cover" loading="lazy">
+</section>
+
+<section class="el-wrap el-story" aria-labelledby="el-special-title">
+  <div>
+    <p class="el-kicker">EvidenceLab Special Features</p>
+    <h2 id="el-special-title">The Illusion of Predictability</h2>
+    <p>What can a precise estimate of an average tell us about the outcome for one person?</p>
+    <a class="el-link" href="special-features/illusion-of-predictability.html">Read the reflection</a>
+  </div>
 </section>
 
 <div class="el-wrap el-picks">

@@ -1,0 +1,34 @@
+---
+title: "The Illusion of Predictability"
+subtitle: "An EvidenceLab special feature"
+---
+
+[All special features](index.qmd)
+
+[Watch the explainer on YouTube](https://www.youtube.com/watch?v=fAoL-OrtLkY)
+
+One cool Monday morning, before I got to work, a study I’ve been working on reminded me of a question I often ask when reviewing public health results.
+
+**When we’re confident about the average, how much does that tell us about what happens to any one person?**
+
+Imagine a study finds that people who receive a treatment improve more, on average, than those who don’t. We can have a precise estimate of that average benefit and still see very different results from person to person. Some improve a lot, some improve a little, and some don’t improve at all.
+
+## What the chart lets readers see
+
+That’s what caught my attention in a 2023 *PNAS* paper by Zhang and colleagues on what they call the *illusion of predictability*. In one experiment, they asked professional data scientists to imagine picking one person at random from each of two groups. What’s the chance that the person from the first group has a higher outcome than the person from the second?
+
+| What the researchers compared | Probability |
+|---|---:|
+| Actual probability of superiority in the experiment | 59% |
+| Average estimate after seeing group means and standard-error bars | 76% |
+| Average estimate after also seeing individual observations | 61% |
+
+The data didn’t change. What readers could see did.
+
+## What this means for public health and AI
+
+A national HIV testing positivity rate can hide different patterns by age, sex, or location. An AI model can perform well overall and still perform poorly for some of the people it’s meant to serve.
+
+I still report averages. I also ask what readers need to see alongside them. Sometimes that’s the spread of individual outcomes. Sometimes it’s a breakdown by group. The explainer shows how those choices can change how predictable the same data appear.
+
+[Read the original study](https://doi.org/10.1073/pnas.2302491120)

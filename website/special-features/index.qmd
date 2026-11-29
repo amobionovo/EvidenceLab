@@ -1,0 +1,12 @@
+---
+title: "EvidenceLab Special Features"
+---
+Standalone videos and reflections on how we interpret data, evaluate AI, and communicate evidence.
+
+## The Illusion of Predictability
+
+A precise estimate of the average can leave plenty of uncertainty about what will happen to an individual.
+
+[Read the reflection](illusion-of-predictability.qmd)
+
+[Watch the explainer on YouTube](https://www.youtube.com/watch?v=fAoL-OrtLkY)
