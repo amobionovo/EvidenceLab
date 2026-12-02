@@ -19,6 +19,14 @@ Each lesson combines:
 Created by **Dr. Amobi Andrew Onovo, PhD, MPH**  
 Epidemiology | Data Science | AI for Global Health
 
+## Lesson 14: The Experiment Paradox
+
+Would you implement one reasonable hospital safety policy or test two to learn which works better? Explore the A/B effect and practice data quality checks, visualization, and inference with simulated data.
+
+[Explore Lesson 14](lessons/14-experiment-paradox/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/14-experiment-paradox/EvidenceLab_14_Experiment_Paradox.ipynb) · [Download the 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-14-experiment-paradox/EvidenceLab_14_Experiment_Paradox_Helena_4K_Pacing_Update.mp4)
+
+[![EvidenceLab #14: Test it or just do it?](lessons/14-experiment-paradox/thumbnail.jpg)](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-14-experiment-paradox/EvidenceLab_14_Experiment_Paradox_Helena_4K_Pacing_Update.mp4)
+
 ## Lesson 13: No Data ≠ No Risk
 
 Explore empirical Bayesian kriging, sparse surveillance, and the distinction between observed reports and spatial estimates.
@@ -263,6 +271,7 @@ For a local Jupyter environment, install the lesson dependencies with `pip insta
 | 11 | Lasso Variable Selection and GWR | [Explanation, infographic, and Colab notebook](lessons/11-lasso-variable-selection/README.md) |
 | 12 | Hotspot ≠ Driver | [Infographic and Colab notebook](lessons/12-hotspot-not-driver/README.md) |
 | 13 | No Data ≠ No Risk | [Infographic, explainer, and research context](lessons/13-no-data-not-no-risk/README.md) |
+| 14 | The Experiment Paradox | [Infographic, 4K explainer, and Colab notebook](lessons/14-experiment-paradox/README.md) |
 
 Future lessons can follow the same numbered folder structure under `lessons/`.
 
