@@ -27,6 +27,8 @@ Would you implement one reasonable hospital safety policy or test two to learn w
 
 [![EvidenceLab #14: Test it or just do it?](lessons/14-experiment-paradox/thumbnail.jpg)](https://youtu.be/Wvg82N6XwCA)
 
+![EvidenceLab #14 infographic: The Experiment Paradox](lessons/14-experiment-paradox/infographic.png)
+
 ## Lesson 13: No Data ≠ No Risk
 
 Explore empirical Bayesian kriging, sparse surveillance, and the distinction between observed reports and spatial estimates.
