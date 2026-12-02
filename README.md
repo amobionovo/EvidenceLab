@@ -23,9 +23,9 @@ Epidemiology | Data Science | AI for Global Health
 
 Would you implement one reasonable hospital safety policy or test two to learn which works better? Explore the A/B effect and practice data quality checks, visualization, and inference with simulated data.
 
-[Explore Lesson 14](lessons/14-experiment-paradox/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/14-experiment-paradox/EvidenceLab_14_Experiment_Paradox.ipynb) · [Download the 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-14-experiment-paradox/EvidenceLab_14_Experiment_Paradox_Helena_4K_Pacing_Update.mp4)
+[Explore Lesson 14](lessons/14-experiment-paradox/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/14-experiment-paradox/EvidenceLab_14_Experiment_Paradox.ipynb) · [Watch on YouTube](https://youtu.be/Wvg82N6XwCA) · [Download the 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-14-experiment-paradox/EvidenceLab_14_Experiment_Paradox_Helena_4K_Pacing_Update.mp4)
 
-[![EvidenceLab #14: Test it or just do it?](lessons/14-experiment-paradox/thumbnail.jpg)](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-14-experiment-paradox/EvidenceLab_14_Experiment_Paradox_Helena_4K_Pacing_Update.mp4)
+[![EvidenceLab #14: Test it or just do it?](lessons/14-experiment-paradox/thumbnail.jpg)](https://youtu.be/Wvg82N6XwCA)
 
 ## Lesson 13: No Data ≠ No Risk
 
