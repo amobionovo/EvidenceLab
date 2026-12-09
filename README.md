@@ -23,9 +23,9 @@ Epidemiology | Data Science | AI for Global Health
 
 Parametric and nonparametric tests on real data: the World Happiness Report 2026 ranked 147 countries and territories, and none of the 41 African entries made the global top 30. Compare Welch's t-test with the Mann–Whitney U test, read published 95% confidence intervals, and see when a paired design changes the test.
 
-[Explore Lesson 15](lessons/15-parametric-nonparametric/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/15-parametric-nonparametric/EvidenceLab_15_Parametric_Nonparametric.ipynb) · [Download the 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-15-parametric-nonparametric/EvidenceLab_15_YouTube_4K_Final.mp4)
+[Explore Lesson 15](lessons/15-parametric-nonparametric/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/15-parametric-nonparametric/EvidenceLab_15_Parametric_Nonparametric.ipynb) · [Watch on YouTube](https://youtu.be/-NHkaZmOeyE) · [Download the 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-15-parametric-nonparametric/EvidenceLab_15_YouTube_4K_Final.mp4)
 
-[![EvidenceLab #15: If the t-test doesn't fit, what do you do?](lessons/15-parametric-nonparametric/thumbnail.jpg)](https://github.com/amobionovo/EvidenceLab/releases/tag/lesson-15-parametric-nonparametric)
+[![EvidenceLab #15: If the t-test doesn't fit, what do you do?](lessons/15-parametric-nonparametric/thumbnail.jpg)](https://youtu.be/-NHkaZmOeyE)
 
 ![EvidenceLab #15 infographic: parametric and nonparametric tests](lessons/15-parametric-nonparametric/infographic.png)
 
