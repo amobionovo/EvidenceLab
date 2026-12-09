@@ -1,0 +1,109 @@
+1
+00:00:00,250 --> 00:00:02,480
+In a pharmaceutical data science interview,
+
+2
+00:00:02,530 --> 00:00:05,916
+I was asked to explain parametric
+and nonparametric statistics.
+
+3
+00:00:06,166 --> 00:00:08,042
+Here's the example I'd use today.
+
+4
+00:00:08,892 --> 00:00:13,727
+The 2026 World Happiness Report
+ranked 147 countries and territories.
+
+5
+00:00:14,377 --> 00:00:17,435
+Forty-one were African,
+and none made the top 30.
+
+6
+00:00:19,985 --> 00:00:23,108
+Mauritius led the African countries at 73rd.
+
+7
+00:00:23,558 --> 00:00:27,358
+Nigeria ranked 106th, and Ghana 115th.
+
+8
+00:00:41,908 --> 00:00:46,613
+A parametric approach specifies a model
+shape and estimates its parameters.
+
+9
+00:00:47,063 --> 00:00:51,065
+A nonparametric approach can estimate
+a curve without choosing a fixed
+
+10
+00:00:51,115 --> 00:00:52,703
+distributional shape.
+
+11
+00:00:53,153 --> 00:00:54,850
+Both still have assumptions.
+
+12
+00:00:56,000 --> 00:00:58,114
+Each score is a country average.
+
+13
+00:00:58,964 --> 00:01:00,997
+If we're comparing the group means,
+
+14
+00:01:01,047 --> 00:01:03,118
+Welch's t-test is an option.
+
+15
+00:01:04,668 --> 00:01:07,873
+Mann–Whitney U compares
+the ordering of scores.
+
+16
+00:01:08,723 --> 00:01:12,011
+Differences in spread or shape
+can influence its result, too.
+
+17
+00:01:17,361 --> 00:01:21,411
+Compare the same countries across
+two periods and the design changes.
+
+18
+00:01:21,761 --> 00:01:23,765
+Now the observations are paired.
+
+19
+00:01:24,715 --> 00:01:26,569
+Start with the question and design,
+
+20
+00:01:26,619 --> 00:01:30,776
+inspect the data, choose the test,
+and report the effect and uncertainty.
+
+21
+00:01:32,226 --> 00:01:36,756
+In the Colab lab, you can explore all 41
+ranked African countries and run these
+
+22
+00:01:36,806 --> 00:01:38,366
+comparisons yourself.
+
+23
+00:01:40,516 --> 00:01:43,314
+Follow Dr. Amobi Andrew Onovo for more.
+
+24
+00:01:43,564 --> 00:01:45,446
+EvidenceLab. See it.
+
+25
+00:01:45,496 --> 00:01:47,749
+Understand it. Run it.
