@@ -1,86 +1,436 @@
 ---
-title: "EvidenceLab Lessons"
-toc: false
+pagetitle: "EvidenceLab Lessons"
+description: "Sixteen free EvidenceLab lessons in epidemiology, statistics and data science, each with a video and runnable code."
+page-layout: custom
 ---
 
-Explore statistics, epidemiology, and data science through visual explainers and worked examples. Where a notebook is available, open it in Colab and try changing the inputs.
+```{=html}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body:has(.elx) #quarto-header, body:has(.elx) .nav-footer, body:has(.elx) #quarto-margin-sidebar, body:has(.elx) #title-block-header { display:none !important; }
+body:has(.elx) { background:#021F36; padding-top:0 !important; }
+body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .page-columns { max-width:none !important; padding:0 !important; margin:0 !important; display:block !important; }
+.elx h1,.elx h2,.elx h3{border:0;padding:0;color:inherit}
+.elx a{text-decoration:none}
+.elx footer a{color:#8FFFEF}.elx footer a:hover{color:#fff}
+.elx :focus-visible{outline:3px solid #F4B63F;outline-offset:4px}
+@media (max-width: 720px){ .elx header{position:static !important} }
+.elx a{color:#8FFFEF}.elx a:hover{color:#FFFFFF}
+.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5)}
+.lift{transition:transform 240ms cubic-bezier(0.22,1,0.36,1),border-color 240ms}
+.lift:hover{transform:translateY(-6px);border-color:rgba(0,191,166,.55)}
+.lift:hover .thumb{transform:scale(1.04)}
+.thumb{transition:transform 800ms cubic-bezier(0.22,1,0.36,1)}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-40px) scale(1.12)}100%{transform:translate(0,0) scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.orb{animation:drift 20s cubic-bezier(0.76,0,0.24,1) infinite}
+.rise{animation:rise 1100ms cubic-bezier(0.16,1,0.3,1) both}
+@media (prefers-reduced-motion: reduce){.orb,.rise{animation:none}}
+</style>
+<div class="elx">
+<div style="position: relative; overflow: hidden; background: #021F36; color: #FFFFFF; font-family: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif; min-height: 100vh">
+<div class="orb" aria-hidden="true" style="position: absolute; top: -240px; right: -180px; width: 780px; height: 780px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,191,166,.28), transparent); pointer-events: none"></div>
+<div class="orb" aria-hidden="true" style="position: absolute; top: 1600px; left: -260px; width: 760px; height: 760px; border-radius: 50%; background: radial-gradient(closest-side, rgba(108,195,240,.18), transparent); pointer-events: none"></div>
 
-::: {.feature-grid}
-::: {.feature}
-### 01. 95% Confidence Interval vs 95% Credible Interval
+<header class="glass" style="position: sticky; top: 0; z-index: 10; border-width: 0 0 1px 0; background: rgba(2,31,54,.62)">
+<div style="max-width: 1520px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 48px); min-height: 76px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
+<span aria-hidden="true" style="width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg, #00BFA6, #004A7C); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px">E</span>
+<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-weight: 800; font-size: 17px">EvidenceLab</span><span style="font-size: 12px; color: rgba(255,255,255,.76); letter-spacing: .08em; text-transform: uppercase">Originals</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
+<a href="index.html" style="color: rgba(255,255,255,.86); text-decoration: none">The AI Office</a>
+<a href="lessons.html" style="color: #FFFFFF; font-weight: 600; text-decoration: none">Lessons</a>
+<a href="beyond-ai-hype/index.html" style="color: rgba(255,255,255,.86); text-decoration: none">Beyond the AI Hype</a>
+<a href="https://www.youtube.com/@DrOnovo007" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 11px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Subscribe on YouTube</a>
+</nav>
+</div>
+</header>
 
-[Read lesson](lessons/01-confidence-vs-credible-interval.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/01-confidence-vs-credible-interval/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/01-confidence-vs-credible-interval/confidence_vs_credible_intervals.ipynb)
-:::
+<section style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(64px, 7vw, 120px) clamp(16px, 3vw, 48px) 0">
+<p class="rise" style="margin: 0 0 18px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #8FFFEF">EvidenceLab · Free lessons</p>
+<h1 class="rise" style="margin: 0; max-width: 1000px; font-size: clamp(3rem, 1.4rem + 5vw, 6.5rem); font-weight: 800; line-height: .98; letter-spacing: -.035em">See it. Understand it. <span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400; color: #8FFFEF">Run it.</span></h1>
+<p class="rise" style="margin: 26px 0 0; max-width: 720px; font-size: 19px; line-height: 1.6; color: rgba(255,255,255,.80)">Sixteen practical lessons in epidemiology, statistics and data science. Each one comes with a short video and runnable code you can open without setting anything up.</p>
+<div class="rise" style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px">
+<span class="glass" style="padding: 8px 16px; border-radius: 999px">16 lessons</span>
+<span class="glass" style="padding: 8px 16px; border-radius: 999px">Video + notebook</span>
+<span class="glass" style="padding: 8px 16px; border-radius: 999px">Free to use</span>
+</div>
+</section>
 
-::: {.feature}
-### 02. Missing Data in Real Life
+<section style="position: relative; max-width: 1520px; margin: 0 auto; padding: 64px clamp(16px, 3vw, 48px) clamp(96px, 9vw, 160px)">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: clamp(16px, 2vw, 28px)">
 
-[Read lesson](lessons/02-missing-data.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/02-missing-data/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/02-missing-data/missing_data.ipynb) · [Watch explainer](https://youtu.be/FQw8KHLwz7E)
-:::
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
 
-::: {.feature}
-### 03. Competing Risks
 
-[Read lesson](lessons/03-competing-risks.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/03-competing-risks/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/03-competing-risks/competing_risks.ipynb) · [Watch explainer](https://youtu.be/K4AsjUVrxmk)
-:::
+<div style="position: absolute; inset: 0; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; background: radial-gradient(closest-side at 80% 20%, rgba(0,191,166,.4), transparent), linear-gradient(135deg, #04365A, #021F36)">
+<span style="font-size: 14px; font-weight: 600; color: #8FFFEF">EvidenceLab #01</span>
+<span style="font-size: 26px; font-weight: 800; line-height: 1.1">95% Confidence vs Credible Interval</span>
+</div>
 
-::: {.feature}
-### 04. CFR vs IFR
 
-[Read lesson](lessons/04-cfr-vs-ifr.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/04-cfr-vs-ifr/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/04-cfr-vs-ifr/EvidenceLab_04_CFR_vs_IFR_FINAL.ipynb) · [Watch explainer](https://youtu.be/GtSMh6veBxo)
-:::
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 01</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">95% Confidence vs Credible Interval</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">What a frequentist interval and a Bayesian interval each let you say.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/MpUc2hh9gzM" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
 
-::: {.feature}
-### 05. Outlier and Anomaly Detection
+<a href="lessons/01-confidence-vs-credible-interval.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
 
-[Read lesson](lessons/05-outlier-anomaly-detection.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/05-outlier-anomaly-detection/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/05-outlier-anomaly-detection/EvidenceLab_05_Outliers_Anomalies_FINAL_v2.ipynb)
-:::
+</div>
+</div>
+</article>
 
-::: {.feature}
-### 06. Exploratory Data Analysis
 
-[Read lesson](lessons/06-exploratory-data-analysis.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/06-exploratory-data-analysis/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/06-exploratory-data-analysis/EvidenceLab_06_Exploratory_Data_Analysis_Framingham_Interactive.ipynb) · [Watch explainer](https://www.youtube.com/watch?v=Ax0CZ8vyyvU)
-:::
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
 
-::: {.feature}
-### 07. Beyond Averages
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/02-missing-data/assets/missing_data_video_thumbnail.png" alt="EvidenceLab lesson 02 thumbnail: Missing Data in Real Life" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
 
-[Read lesson](lessons/07-behavioural-profiling.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/07-behavioural-profiling/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/07-behavioural-profiling/EvidenceLab_07_Behavioural_Profiling_Beginner_Guided.ipynb) · [Watch explainer](https://youtu.be/EJFrvBTmLX8)
-:::
 
-::: {.feature}
-### 08. When One Person Becomes Two
 
-[Read lesson](lessons/08-deduplication-composite-key.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/08-deduplication-composite-key/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/08-deduplication-composite-key/EvidenceLab_08_Deduplication_Composite_Key_FIXED.ipynb) · [Watch explainer](https://www.youtube.com/watch?v=Arcg41h3-TU)
-:::
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 02</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Missing Data in Real Life</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Ask why the data is missing before you fill the gap.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/FQw8KHLwz7E" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
 
-::: {.feature}
-### 09. Can We See the Next Outbreak Coming?
+<a href="lessons/02-missing-data.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
 
-[Read lesson](lessons/09-anticipatory-epidemic-intelligence.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/09-anticipatory-epidemic-intelligence/README.md) · [Watch explainer](https://youtu.be/1EKMhVoVA5w)
-:::
+</div>
+</div>
+</article>
 
-::: {.feature}
-### 10. Why One Dataset Is Not Enough
 
-[Read lesson](lessons/10-data-triangulation-harmonization.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/10-data-triangulation-harmonization/README.md) · [Watch explainer](https://youtu.be/aIDAh_EtFj4)
-:::
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
 
-::: {.feature}
-### 11. Why These Four?
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/03-competing-risks/assets/competing_risks_thumbnail.png" alt="EvidenceLab lesson 03 thumbnail: Competing Risks" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
 
-[Read lesson](lessons/11-lasso-variable-selection.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/11-lasso-variable-selection/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/11-lasso-variable-selection/EvidenceLab_11_Lasso_Data_Cleaning_Interactive_Colab_v2_EXECUTED.ipynb) · [Watch explainer](https://youtu.be/55_w2VwQGbI)
-:::
 
-::: {.feature}
-### 12. Hotspot ≠ Driver
 
-[Read lesson](lessons/12-hotspot-not-driver.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/12-hotspot-not-driver/README.md) · [Run in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/12-hotspot-not-driver/EvidenceLab_12_Hotspot_vs_GWR_Colab_v4_GiStar_Executed.ipynb) · [Watch explainer](https://youtu.be/X31gBdI5FdI)
-:::
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 03</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Competing Risks</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">When another event happens first, and why it changes the analysis.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/K4AsjUVrxmk" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
 
-::: {.feature}
-### 13. No Data ≠ No Risk
+<a href="lessons/03-competing-risks.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
 
-[Read lesson](lessons/13-no-data-not-no-risk.qmd) · [GitHub source](https://github.com/amobionovo/EvidenceLab/blob/main/lessons/13-no-data-not-no-risk/README.md) · [Watch explainer](https://www.youtube.com/watch?v=vYiFLvz3ZhM) · [Download explainer](https://github.com/amobionovo/EvidenceLab/releases/tag/lesson-13-no-data-not-no-risk)
-:::
-:::
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/04-cfr-vs-ifr/assets/cfr_vs_ifr_thumbnail.png" alt="EvidenceLab lesson 04 thumbnail: CFR vs IFR" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 04</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">CFR vs IFR</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Same deaths, different denominator, different story.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/GtSMh6veBxo" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/04-cfr-vs-ifr.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/05-outlier-anomaly-detection/assets/EvidenceLab_05_Video_Thumbnail.png" alt="EvidenceLab lesson 05 thumbnail: Outlier and Anomaly Detection" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 05</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Outlier and Anomaly Detection</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Before you delete that point: not so fast.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/k5Bqoest3iE" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/05-outlier-anomaly-detection.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/06-exploratory-data-analysis/assets/eda_thumbnail_pattern_photo.png" alt="EvidenceLab lesson 06 thumbnail: Exploratory Data Analysis" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 06</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Exploratory Data Analysis</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">The pattern I almost dismissed.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/Ax0CZ8vyyvU" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/06-exploratory-data-analysis.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/07-behavioural-profiling/assets/behavioural_profiling_thumbnail_master.png" alt="EvidenceLab lesson 07 thumbnail: Beyond Averages" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 07</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Beyond Averages</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Behavioural profiling: one population, different patterns.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/EJFrvBTmLX8" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/07-behavioural-profiling.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/08-deduplication-composite-key/assets/deduplication_thumbnail_master.png" alt="EvidenceLab lesson 08 thumbnail: When One Person Becomes Two" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 08</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">When One Person Becomes Two</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Deduplication without blind deletion.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/Arcg41h3-TU" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/08-deduplication-composite-key.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/09-anticipatory-epidemic-intelligence/assets/anticipatory_epidemic_intelligence_thumbnail.png" alt="EvidenceLab lesson 09 thumbnail: Can We See the Next Outbreak Coming?" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 09</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Can We See the Next Outbreak Coming?</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Anticipatory epidemic intelligence and useful lead time.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/1EKMhVoVA5w" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/09-anticipatory-epidemic-intelligence.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/10-data-triangulation-harmonization/assets/data_triangulation_thumbnail_3840x2160.jpg" alt="EvidenceLab lesson 10 thumbnail: Why One Dataset Is Not Enough" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 10</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Why One Dataset Is Not Enough</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Triangulating and harmonising surveillance data.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/aIDAh_EtFj4" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/10-data-triangulation-harmonization.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/11-lasso-variable-selection/assets/lasso_thumbnail.png" alt="EvidenceLab lesson 11 thumbnail: Why These Four?" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 11</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Why These Four?</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Lasso variable selection, from 49 variables to 4.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/55_w2VwQGbI" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/11-lasso-variable-selection.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/12-hotspot-not-driver/assets/hotspot_thumbnail.jpg" alt="EvidenceLab lesson 12 thumbnail: Hotspot ≠ Driver" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 12</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Hotspot ≠ Driver</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Three maps, three questions.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/X31gBdI5FdI" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/12-hotspot-not-driver.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/13-no-data-not-no-risk/assets/no_data_not_no_risk_thumbnail.jpg" alt="EvidenceLab lesson 13 thumbnail: No Data ≠ No Risk" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 13</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">No Data ≠ No Risk</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Empirical Bayesian kriging, explained.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/vYiFLvz3ZhM" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="lessons/13-no-data-not-no-risk.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/14-experiment-paradox/thumbnail.jpg" alt="EvidenceLab lesson 14 thumbnail: The Experiment Paradox" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+<span style="position: absolute; top: 12px; right: 12px; padding: 5px 12px; border-radius: 999px; background: #F4B63F; color: #021F36; font-size: 13px; font-weight: 800">New</span>
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 14</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">The Experiment Paradox</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Test it, or just do it?</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/Wvg82N6XwCA" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="https://github.com/amobionovo/EvidenceLab/tree/main/lessons/14-experiment-paradox" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+<img class="thumb" src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/15-parametric-nonparametric/thumbnail.jpg" alt="EvidenceLab lesson 15 thumbnail: If the t-test Doesn’t Fit" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+
+
+
+<span style="position: absolute; top: 12px; right: 12px; padding: 5px 12px; border-radius: 999px; background: #F4B63F; color: #021F36; font-size: 13px; font-weight: 800">New</span>
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 15</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">If the t-test Doesn’t Fit</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Parametric vs nonparametric tests, and how to choose.</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/-NHkaZmOeyE" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+<a href="https://github.com/amobionovo/EvidenceLab/tree/main/lessons/15-parametric-nonparametric" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open the lesson</a>
+
+</div>
+</div>
+</article>
+
+
+<article class="glass lift" style="border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #04365A">
+
+
+<div style="position: absolute; inset: 0; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; background: radial-gradient(closest-side at 80% 20%, rgba(0,191,166,.4), transparent), linear-gradient(135deg, #04365A, #021F36)">
+<span style="font-size: 14px; font-weight: 600; color: #8FFFEF">EvidenceLab #16</span>
+<span style="font-size: 26px; font-weight: 800; line-height: 1.1">25% Extra Pay or 7 Extra Days?</span>
+</div>
+
+
+<span style="position: absolute; top: 12px; right: 12px; padding: 5px 12px; border-radius: 999px; background: #F4B63F; color: #021F36; font-size: 13px; font-weight: 800">New</span>
+
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8FFFEF">Lesson 16</p>
+<h2 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">25% Extra Pay or 7 Extra Days?</h2>
+<p style="margin: 0; color: rgba(255,255,255,.76); line-height: 1.5; font-size: 15px; flex-grow: 1">Discrete choice experiments, Part 1: what would make health workers stay?</p>
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://youtu.be/O-nA-cYHu_0" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 15px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="11" height="12" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch</a>
+
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+<footer style="border-top: 1px solid rgba(255,255,255,.1); background: rgba(1,16,29,.6)">
+<div style="max-width: 1520px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 15px; color: rgba(255,255,255,.76)">
+<p style="margin: 0">EvidenceLab · Created by Dr Amobi Andrew Onovo · Quantium Insights LLC</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px"><a href="https://quantiuminsights.com/">Quantium Insights</a><a href="https://github.com/amobionovo/EvidenceLab">GitHub</a><a href="https://www.youtube.com/@DrOnovo007">YouTube</a><a href="https://www.linkedin.com/in/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025/">LinkedIn</a></div>
+</div>
+</footer>
+</div>
+</div>
+```
