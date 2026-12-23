@@ -66,7 +66,7 @@ body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .pag
 <a class="pill glass" href="#cast" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-size: 17px; box-shadow: none">Meet the cast</a>
 </div>
 <div class="rise d3 glass" style="position: relative; margin: 64px auto 0; max-width: 1240px; border-radius: 8px; padding: 10px; overflow: hidden">
-<img src="assets/ai-office-cast-clean.webp" alt="The AI Office cast: Mr. Biggs, B.O.T., Ada and Dr. Insight" style="display: block; width: 100%; height: auto; border-radius: 4px">
+<img src="assets/ai-office-approved-cast.png" alt="The AI Office cast: Mr. Biggs, B.O.T., Ada and Dr. Insight" style="display: block; width: 100%; height: auto; border-radius: 4px">
 <div aria-hidden="true" style="position: absolute; inset: 10px; border-radius: 4px; background: linear-gradient(120deg, rgba(255,255,255,.16), rgba(255,255,255,0) 38%), linear-gradient(to top, rgba(2,31,54,.55), rgba(2,31,54,0) 40%); pointer-events: none"></div>
 </div>
 </section>
