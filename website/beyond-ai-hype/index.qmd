@@ -1,30 +1,119 @@
 ---
-title: "Beyond the AI Hype"
-subtitle: "What Really Matters"
+pagetitle: "Beyond the AI Hype"
+description: "Beyond the AI Hype: short reflections and animated explainers on what AI actually delivers, and how to measure it."
+page-layout: custom
 ---
 
-A weekly thought-leadership series hosted by Dr. Amobi Andrew Onovo, exploring what actually makes AI useful, responsible, equitable and effective.
+```{=html}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body:has(.elx) #quarto-header, body:has(.elx) .nav-footer, body:has(.elx) #quarto-margin-sidebar, body:has(.elx) #title-block-header { display:none !important; }
+body:has(.elx) { background:#021F36; padding-top:0 !important; }
+body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .page-columns { max-width:none !important; padding:0 !important; margin:0 !important; display:block !important; }
+.elx h1,.elx h2,.elx h3{border:0;padding:0;color:inherit}
+.elx a{text-decoration:none}
+.elx footer a{color:#8FFFEF}.elx footer a:hover{color:#fff}
+.elx :focus-visible{outline:3px solid #F4B63F;outline-offset:4px}
+@media (max-width: 720px){ .elx header{position:static !important} }
+.elx a{color:#8FFFEF}.elx a:hover{color:#FFFFFF}
+.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5)}
+.lift{transition:transform 240ms cubic-bezier(0.22,1,0.36,1),border-color 240ms}
+.lift:hover{transform:translateY(-6px);border-color:rgba(244,182,63,.6)}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-40px) scale(1.12)}100%{transform:translate(0,0) scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes glow{0%,100%{text-shadow:0 0 0 rgba(244,182,63,0)}50%{text-shadow:0 0 28px rgba(244,182,63,.55)}}
+.orb{animation:drift 20s cubic-bezier(0.76,0,0.24,1) infinite}
+.rise{animation:rise 1100ms cubic-bezier(0.16,1,0.3,1) both}
+.neq{animation:glow 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.orb,.rise,.neq{animation:none}}
+</style>
+<div class="elx">
+<div style="position: relative; overflow: hidden; background: #021F36; color: #FFFFFF; font-family: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif; min-height: 100vh">
+<div class="orb" aria-hidden="true" style="position: absolute; top: -220px; left: 30%; width: 820px; height: 820px; border-radius: 50%; background: radial-gradient(closest-side, rgba(244,182,63,.2), transparent); pointer-events: none"></div>
+<div class="orb" aria-hidden="true" style="position: absolute; top: 1100px; right: -240px; width: 760px; height: 760px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,191,166,.22), transparent); pointer-events: none"></div>
 
-## Core promise
+<header class="glass" style="position: sticky; top: 0; z-index: 10; border-width: 0 0 1px 0; background: rgba(2,31,54,.62)">
+<div style="max-width: 1520px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 48px); min-height: 76px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="../index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
+<span aria-hidden="true" style="width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg, #00BFA6, #004A7C); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px">E</span>
+<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-weight: 800; font-size: 17px">EvidenceLab</span><span style="font-size: 12px; color: rgba(255,255,255,.76); letter-spacing: .08em; text-transform: uppercase">Originals</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
+<a href="../index.html" style="color: rgba(255,255,255,.86); text-decoration: none">The AI Office</a>
+<a href="../lessons.html" style="color: rgba(255,255,255,.86); text-decoration: none">Lessons</a>
+<a href="../beyond-ai-hype/index.html" style="color: #FFFFFF; font-weight: 600; text-decoration: none">Beyond the AI Hype</a>
+<a href="https://www.youtube.com/@DrOnovo007" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 11px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Subscribe on YouTube</a>
+</nav>
+</div>
+</header>
 
-Every episode starts with a common assumption, challenges it using a relatable scenario, and ends with a practical question for leaders, teams and communities.
+<section style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(64px, 7vw, 120px) clamp(16px, 3vw, 48px) 0">
+<p class="rise" style="margin: 0 0 18px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #F4B63F">A LinkedIn and YouTube series</p>
+<h1 class="rise" style="margin: 0; font-size: clamp(3.5rem, 1.4rem + 6.6vw, 8rem); font-weight: 800; line-height: .95; letter-spacing: -.035em">Beyond the <span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400; color: #F4B63F">AI Hype</span></h1>
+<p class="rise" style="margin: 28px 0 0; max-width: 760px; font-size: 20px; line-height: 1.6; color: rgba(255,255,255,.82)">Short reflections and animated explainers on what AI actually delivers, and how to measure it. Each one starts with a question an epidemiologist would ask.</p>
+</section>
 
-## Episode 01: Automation ≠ Transformation
+<section style="position: relative; max-width: 1520px; margin: 0 auto; padding: 72px clamp(16px, 3vw, 48px) 0; display: flex; flex-direction: column; gap: clamp(20px, 2.4vw, 36px)">
 
-*When we automate a broken process, we don't necessarily solve the problem. Sometimes, we simply make it happen faster.*
+<article class="glass lift" style="border-radius: 8px; padding: clamp(28px, 3.5vw, 56px); display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: center; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 14px; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.72)">Episode 01</p>
+<h2 style="margin: 0; font-size: clamp(2.25rem, 1.2rem + 3vw, 4rem); font-weight: 800; line-height: 1; letter-spacing: -.03em">Automation <span class="neq" style="color: #F4B63F">≠</span> Transformation</h2>
+<p style="margin: 20px 0 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1.35; color: #8FFFEF">Before asking “What can we automate?” perhaps we should ask “What should we change?”</p>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.78)">A report that once took three days now takes three minutes. But if submissions are still missing and nobody owns the follow-up, the process is faster and the problem remains.</p>
+</div>
+<div style="flex: 0 1 300px; display: flex; flex-direction: column; gap: 12px">
+<a href="https://youtu.be/aq2z240arwY" style="background: #F4B63F; color: #021F36; font-weight: 600; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 10px"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch the explainer</a>
+<a href="../index.html" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-size: 16px; text-align: center">See it as a comedy: The AI Office</a>
+</div>
+</article>
 
-If reporting moves from three days to three minutes but the data are incomplete and no one acts on the findings, the problem remains.
+<article class="glass lift" style="border-radius: 8px; padding: clamp(28px, 3.5vw, 56px); display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: center; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45)">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 14px; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.72)">Episode 02</p>
+<h2 style="margin: 0; font-size: clamp(2.25rem, 1.2rem + 3vw, 4rem); font-weight: 800; line-height: 1; letter-spacing: -.03em">More Data <span class="neq" style="color: #F4B63F">≠</span> Better Decisions</h2>
+<p style="margin: 20px 0 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1.35; color: #8FFFEF">Start with the decision. Work backwards to the data.</p>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.78)">A dashboard shows vaccinations falling. Is it missing reports, or children truly being missed? Same apparent decline, two very different decisions.</p>
+</div>
+<div style="flex: 0 1 300px; display: flex; flex-direction: column; gap: 12px">
+<a href="https://youtu.be/PcZzLgs5LRE" style="background: #F4B63F; color: #021F36; font-weight: 600; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 10px"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch the explainer</a>
+<a href="https://youtube.com/shorts/aWvq_vtH5nI" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-size: 16px; text-align: center">Watch the Short</a>
+</div>
+</article>
 
-**Before asking what we can automate, ask what we should change.**
+<article class="glass lift" style="border-radius: 8px; padding: clamp(28px, 3.5vw, 56px); display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: center; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45); border-color: rgba(244,182,63,.45)">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 14px; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #F4B63F">Episode 03 · Latest</p>
+<h2 style="margin: 0; font-size: clamp(2.25rem, 1.2rem + 3vw, 4rem); font-weight: 800; line-height: 1; letter-spacing: -.03em">AI Adoption <span class="neq" style="color: #F4B63F">≠</span> AI Impact</h2>
+<p style="margin: 20px 0 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1.35; color: #8FFFEF">Adoption tells us how widely AI is used. Impact tells us what difference it makes.</p>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.78)">Ninety percent of staff using AI sounds impressive. The epidemiologist’s question is the counterfactual: what would have happened without it?</p>
+</div>
+<div style="flex: 0 1 300px; display: flex; flex-direction: column; gap: 12px">
+<a href="https://youtu.be/zVEv4I1SQ8E" style="background: #F4B63F; color: #021F36; font-weight: 600; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 10px"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Watch the explainer</a>
+<a href="https://youtube.com/shorts/vcySJx0hu70" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-size: 16px; text-align: center">Watch the Short</a>
+</div>
+</article>
+</section>
 
-The digital-twin presentation is planned; no video has been published or embedded here yet.
+<section style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(80px, 8vw, 140px) clamp(16px, 3vw, 48px)">
+<div class="glass" style="border-radius: 8px; padding: clamp(28px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(1.8rem, 1rem + 2vw, 3rem); font-weight: 800; letter-spacing: -.02em">More episodes on the way.</h2>
+<p style="margin: 12px 0 0; font-size: 18px; color: rgba(255,255,255,.78)">Follow the series on LinkedIn and subscribe on YouTube.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.youtube.com/@DrOnovo007" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-size: 16px">Subscribe on YouTube</a>
+<a href="https://www.linkedin.com/in/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025/" class="glass" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-size: 16px">Follow on LinkedIn</a>
+</div>
+</div>
+</section>
 
-## Planned themes
-
-- More Data ≠ Better Decisions
-- AI Adoption ≠ AI Impact
-- Human-in-the-Loop ≠ Human-in-Control
-- Accuracy ≠ Trustworthiness
-- AI Skills ≠ AI Literacy
-
-[Meet the animated companions in The AI Office](../originals/the-ai-office/index.qmd)
+<footer style="border-top: 1px solid rgba(255,255,255,.1); background: rgba(1,16,29,.6)">
+<div style="max-width: 1520px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 15px; color: rgba(255,255,255,.76)">
+<p style="margin: 0">EvidenceLab · Created by Dr Amobi Andrew Onovo · Quantium Insights LLC</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px"><a href="https://quantiuminsights.com/">Quantium Insights</a><a href="../lessons.html">Lessons</a><a href="https://www.youtube.com/@DrOnovo007">YouTube</a><a href="https://www.linkedin.com/in/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025/">LinkedIn</a></div>
+</div>
+</footer>
+</div>
+</div>
+```
