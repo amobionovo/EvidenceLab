@@ -1,164 +1,187 @@
 ---
-pagetitle: EvidenceLab
+pagetitle: "EvidenceLab Originals: The AI Office"
+description: "The AI Office, a 3D animated comedy from EvidenceLab Originals, plus free lessons and Beyond the AI Hype."
 page-layout: custom
 ---
 
 ```{=html}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-.el-home { --navy:#071b2b; --ink:#10283a; --blue:#004a7c; --mint:#62e2cb; --paper:#f7f7f2; background:var(--paper); color:var(--ink); font-family:system-ui,sans-serif; }
-.el-home *, .el-home *::before, .el-home *::after { box-sizing:border-box; }
-body:has(.el-home) #quarto-content { max-width:none; padding:0; margin:0; display:block; }
-body:has(.el-home) #quarto-header .navbar { background:var(--navy,#071b2b)!important; }
-.el-wrap { width:min(100% - 2.5rem, 74rem); margin-inline:auto; }
-.el-hero { background: radial-gradient(ellipse at 87% 35%,#114759 0%,transparent 55%),var(--navy); color:white; padding-block:clamp(1rem,2.5vw,2rem); }
-.el-story, .el-picks { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.75rem,5vw,4.5rem); align-items:center; }
-.el-home h1,.el-home h2,.el-home h3 { margin:0 0 1rem; padding:0; border:0; line-height:1.05; letter-spacing:-.045em; color:inherit; }
-.el-home h1 { font-size:clamp(2.8rem,6vw,5.25rem); font-weight:800; }
-.el-home h1 span { display:block; color:var(--mint); }
-.el-home h2 { font-size:clamp(2rem,4vw,3.7rem); font-weight:760; }
-.el-home h3 { font-size:clamp(1.65rem,3vw,2.6rem); }
-.el-home p { max-width:55ch; line-height:1.65; }
-.el-home .el-kicker { text-transform:uppercase; font-size:.77rem; font-weight:750; letter-spacing:.15em; margin-bottom:.9rem; }
-.el-hero .el-kicker { color:var(--mint); }
-.el-lead { color:#dcecf1; font-size:1.12rem; }
-.el-home a.el-button { display:inline-block; background:var(--mint); color:var(--navy); border-radius:.45rem; padding:.75rem 1rem; font-weight:750; text-decoration:none; }
-.el-home a.el-link { color:var(--blue); font-weight:720; text-underline-offset:.2em; }
-.el-home a.el-button:hover { background:white; }
-.el-home :focus-visible { outline:3px solid #008378; outline-offset:5px; }
-.el-hero :focus-visible { outline-color:var(--mint); }
-.el-story { padding-block:clamp(1.5rem,4vw,3.25rem); }
-.el-home img { display:block; width:100%; height:auto; border-radius:.65rem; }
-.el-picks { align-items:stretch; gap:1.5rem; padding-bottom:clamp(2.5rem,6vw,5rem); }
-.el-pick { padding:clamp(1.25rem,4vw,2.35rem); background:white; border:1px solid #d7e1df; border-radius:.9rem; }
-.el-pick.el-office { background:var(--navy); color:white; border-color:var(--navy); }
-.el-office img { margin-bottom:1.25rem; }
-.el-office a.el-link { color:var(--mint); }
-@media(max-width:48rem){ .el-story,.el-picks { grid-template-columns:minmax(0,1fr); } }
-
-@scope (.el-hero) {
-.lab{background:#0b2333;border:1px solid #426574;border-radius:20px;overflow:hidden;margin-top:16px}.steps{display:flex;gap:8px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid #395466}.steps button{flex:1;min-width:95px}button{font:inherit;color:inherit;font-weight:650;background:#17384b;border:1px solid #537183;border-radius:8px;padding:6px 12px;cursor:pointer}button[aria-pressed=true],#simulate{background:var(--mint);color:#071b2b;border-color:var(--mint)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffbc70;outline-offset:4px}.stage{padding:12px 14px;display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:12px;align-items:center}.stage svg{width:100%;height:auto;display:block}.card{background:#102c3c;border:1px solid #426574;border-radius:14px;padding:12px 14px;color:#f7fbff}.card #step-title{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 .4rem;color:#f7fbff}.card #step-copy{font-size:.92rem;line-height:1.45;margin:0 0 .55rem}.controls label{color:#eaf7fa;font-size:.9rem}.card p{color:#b6ccd5}.controls{display:grid;gap:8px}.controls input{width:100%;accent-color:var(--mint)}.nav{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:10px}.nav button:disabled{opacity:.5;cursor:default}a{color:var(--mint);text-underline-offset:3px}.foot{padding:0 14px 10px;color:#b6ccd5;font-size:.85rem}.flow{fill:none;stroke-linecap:round;transition:stroke-width .28s,opacity .28s}svg text{font-family:system-ui,sans-serif;fill:#eaf7fa}.tag{font-size:12px;letter-spacing:.09em;font-weight:750}.num{font-weight:800;font-size:26px}.small{font-size:13px;fill:#b6ccd5}@media(prefers-reduced-motion:reduce){.flow{transition:none}}
-
-[hidden]{display:none!important}
-.walkthrough-question{margin:0;padding:10px 14px 0;max-width:none;color:#dcecf1}
-@media(max-width:740px){.stage{grid-template-columns:1fr;padding:12px}.card{padding:16px}}
-}
- .el-hero details.el-walkthrough { margin-top: 1rem; }
-.el-walkthrough summary { width: fit-content; max-width: 100%; padding: .65rem .9rem; border: 1px solid #547989; border-radius: .5rem; background: #102c3c; color: #f7fbff; font-weight: 700; cursor: pointer; }
-.el-walkthrough summary::marker { color: var(--mint); }
-.el-walkthrough summary:hover { border-color: var(--mint); }
+body:has(.elx) #quarto-header, body:has(.elx) .nav-footer, body:has(.elx) #quarto-margin-sidebar, body:has(.elx) #title-block-header { display:none !important; }
+body:has(.elx) { background:#021F36; padding-top:0 !important; }
+body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .page-columns { max-width:none !important; padding:0 !important; margin:0 !important; display:block !important; }
+.elx h1,.elx h2,.elx h3{border:0;padding:0;color:inherit}
+.elx a{text-decoration:none}
+.elx footer a{color:#8FFFEF}.elx footer a:hover{color:#fff}
+.elx :focus-visible{outline:3px solid #F4B63F;outline-offset:4px}
+@media (max-width: 720px){ .elx header{position:static !important} }
+.elx a{color:#8FFFEF}.elx a:hover{color:#FFFFFF}
+.glass{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);box-shadow:0 18px 40px -12px rgba(0,0,0,.45)}
+.lift{transition:transform 240ms cubic-bezier(0.22,1,0.36,1),border-color 240ms}
+.lift:hover{transform:translateY(-6px);border-color:rgba(0,191,166,.55)}
+.pill{transition:transform 140ms,background 180ms}.pill:hover{transform:translateY(-2px)}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-40px) scale(1.12)}100%{transform:translate(0,0) scale(1)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(0,191,166,.55)}50%{box-shadow:0 0 0 14px rgba(0,191,166,0)}}
+.orb{animation:drift 18s cubic-bezier(0.76,0,0.24,1) infinite}
+.orb2{animation:drift 24s cubic-bezier(0.76,0,0.24,1) infinite reverse}
+.track{animation:marquee 38s linear infinite}
+.rise{animation:rise 1200ms cubic-bezier(0.16,1,0.3,1) both}
+.d1{animation-delay:120ms}.d2{animation-delay:260ms}.d3{animation-delay:420ms}
+.play{animation:pulse 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.orb,.orb2,.track,.rise,.play{animation:none}}
 </style>
+<div class="elx">
+<div style="position: relative; overflow: hidden; background: #021F36; color: #FFFFFF; font-family: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif; min-height: 100vh">
 
-<div class="el-home" role="main">
-<section class="el-hero">
-  <div class="el-wrap">
-    <div>
-      <p class="el-kicker">EvidenceLab</p>
-      <h1>See It. Understand It. <span>Run It.</span></h1>
-      <p class="el-lead">Explore statistics, data science, and public health through visual explainers and notebooks you can run yourself.</p>
-      <a class="el-button" href="lessons.html">Explore the lessons</a>
-    </div>
-    <details class="el-walkthrough">
-      <summary>Try the interactive walkthrough</summary>
-    <section class="lab" aria-label="Interactive walkthrough">
-<p class="walkthrough-question">Three clinics report different rates. What would you estimate for a community in between?</p><nav class="steps" aria-label="Walkthrough steps"><button data-step="0" aria-pressed="true">See it</button><button data-step="1" aria-pressed="false">Understand it</button><button data-step="2" aria-pressed="false">Run it</button></nav>
-<div class="stage"><svg viewBox="0 0 620 324" role="img" aria-labelledby="diagram-title diagram-description">
-<title id="diagram-title">Clinic reports flow into a weighted estimate</title><desc id="diagram-description">Three clinic rates feed a model. The estimated rate updates when the weighting rule changes.</desc>
-<text class="tag" x="20" y="29">CLINIC REPORTS</text><text class="tag" x="259" y="29">WEIGHTING RULE</text><text class="tag" x="477" y="29">COMMUNITY</text>
-<path id="flow0" class="flow" d="M 136 90 C 221 90 217 132 265 132" stroke="#65deca"/><path id="flow1" class="flow" d="M 136 166 C 215 166 218 166 265 166" stroke="#ffbc70"/><path id="flow2" class="flow" d="M 136 242 C 221 242 217 200 265 200" stroke="#a9a6fa"/>
-<path id="outflow" class="flow" d="M 406 166 C 445 166 453 166 480 166" stroke="#65deca" stroke-width="16"/>
-<g fill="#16394b" stroke="#416477"><rect x="20" y="61" width="116" height="58" rx="10"/><rect x="20" y="137" width="116" height="58" rx="10"/><rect x="20" y="213" width="116" height="58" rx="10"/><rect x="265" y="107" width="141" height="118" rx="13"/><rect x="480" y="115" width="122" height="102" rx="13"/></g>
-<text x="34" y="85">Clinic A</text><text class="small" x="34" y="105">8 per 100</text><text x="34" y="161">Clinic B</text><text class="small" x="34" y="181">18 per 100</text><text x="34" y="237">Clinic C</text><text class="small" x="34" y="257">28 per 100</text>
-<text class="small" x="287" y="140">Closest / farthest</text><text id="weights" x="287" y="172">—</text><text class="small" x="287" y="199">A / B / C</text>
-<text id="estimate" class="num" x="502" y="163">—</text><text class="small" x="502" y="189">per 100</text><text class="small" x="20" y="308">Ribbon width shows how much each report contributes.</text></svg>
-<div class="card"><h2 id="step-title">What did the clinics report?</h2><p id="step-copy">Clinic A is closest to the community and Clinic C is farthest. The community has no report of its own.</p>
-<div id="controls" class="controls" hidden><label for="strength">Emphasis on nearby clinics <output id="strength-value" for="strength">50%</output></label><input id="strength" type="range" min="0" max="100" value="50" step="5"><button id="simulate" type="button">Run estimate</button><p id="result" role="status" hidden></p></div>
-<div class="nav"><button id="prev" aria-label="Previous step" disabled>←</button><span id="progress">1 of 3</span><button id="next" aria-label="Next step">→</button></div></div></div>
-<div class="foot">Synthetic example using a weighted average. <a href="https://www.youtube.com/watch?v=vYiFLvz3ZhM">Watch Lesson 13 on YouTube</a> to explore empirical Bayesian kriging.</div>
-</section>
-<script>(() => {
-const steps=[
-["What did the clinics report?","Clinic A is closest to the community and Clinic C is farthest. The community has no report of its own."],
-["How do reports become an estimate?","The model combines the reports. When closer clinics get more weight, their ribbons get wider and their rates influence the estimate more."],
-["What if proximity matters more?","Move the slider, then run the estimate. Compare the result with 18 per 100, the estimate when all three clinics count equally."]
-];
-const get=id=>document.getElementById(id);
-const buttons=[...document.querySelectorAll("[data-step]")];
-let step=0;
-const rates=[8,18,28];
-function draw(showEstimate){
- const emphasis=Number(get("strength").value)/100;
- const weights=[(1-emphasis)/3+emphasis*.65,(1-emphasis)/3+emphasis*.25,(1-emphasis)/3+emphasis*.10];
- weights.forEach((weight,i)=>{
-  get("flow"+i).style.strokeWidth=showEstimate?2+weight*30:3;
-  get("flow"+i).style.opacity=showEstimate?.82:.4;
- });
- get("outflow").style.opacity=showEstimate?.82:.18;
- const percentages=weights.map(weight=>Math.round(weight*100));
- percentages[1]+=100-percentages.reduce((sum,value)=>sum+value,0);
- get("weights").textContent=showEstimate?percentages.map(value=>value+"%").join(" / "):"—";
- const estimate=weights.reduce((sum,weight,i)=>sum+weight*rates[i],0).toFixed(1);
- get("estimate").textContent=showEstimate?estimate:"—";
- get("diagram-description").textContent=showEstimate?"The clinic rates combine to an estimate of "+estimate+" per 100.":"Three clinic reports show rates of 8, 18, and 28 per 100.";
- return estimate;
-}
-function showStep(index){
- step=index;
- buttons.forEach((button,i)=>button.setAttribute("aria-pressed",String(i===step)));
- get("step-title").textContent=steps[step][0];
- get("step-copy").textContent=steps[step][1];
- get("progress").textContent=(step+1)+" of 3";
- get("controls").hidden=step!==2;
- get("result").hidden=true;
- get("prev").disabled=step===0;
- get("next").disabled=step===2;
- draw(step!==0);
-}
-buttons.forEach((button,index)=>button.addEventListener("click",()=>showStep(index)));
-get("prev").addEventListener("click",()=>showStep(step-1));
-get("next").addEventListener("click",()=>showStep(step+1));
-get("strength").addEventListener("input",()=>{get("strength-value").textContent=get("strength").value+"%";get("result").hidden=true;draw(false)});
-get("simulate").addEventListener("click",()=>{const estimate=draw(true);get("result").hidden=false;get("result").textContent="Estimated rate: "+estimate+" per 100."});
-showStep(0);
-})();</script>
-    </details>
-  </div>
+<div class="orb" aria-hidden="true" style="position: absolute; top: -220px; left: -160px; width: 760px; height: 760px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,191,166,.32), transparent); pointer-events: none"></div>
+<div class="orb2" aria-hidden="true" style="position: absolute; top: 380px; right: -260px; width: 820px; height: 820px; border-radius: 50%; background: radial-gradient(closest-side, rgba(108,195,240,.22), transparent); pointer-events: none"></div>
+<div class="orb" aria-hidden="true" style="position: absolute; top: 2500px; left: 20%; width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(closest-side, rgba(244,182,63,.14), transparent); pointer-events: none"></div>
+
+<header class="glass" style="position: sticky; top: 0; z-index: 10; border-width: 0 0 1px 0; box-shadow: none; background: rgba(2,31,54,.62)">
+<div style="max-width: 1520px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 48px); min-height: 76px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
+<span aria-hidden="true" style="width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg, #00BFA6, #004A7C); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px">E</span>
+<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-weight: 800; font-size: 17px">EvidenceLab</span><span style="font-size: 12px; color: rgba(255,255,255,.76); letter-spacing: .08em; text-transform: uppercase">Originals</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
+<a href="#episode" style="color: rgba(255,255,255,.86); text-decoration: none">The AI Office</a>
+<a href="#cast" style="color: rgba(255,255,255,.86); text-decoration: none">Cast</a>
+<a href="#episodes" style="color: rgba(255,255,255,.86); text-decoration: none">Episodes</a>
+<a href="#explore" style="color: rgba(255,255,255,.86); text-decoration: none">Explore EvidenceLab</a>
+<a class="pill" href="#episode" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 11px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">The pilot</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(64px, 8vw, 130px) clamp(16px, 3vw, 48px) 48px; text-align: center">
+<p class="rise" style="margin: 0 0 24px; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #8FFFEF"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #00BFA6"></span>EvidenceLab Originals · A 3D animated comedy series</p>
+<h1 class="rise d1" style="margin: 0; font-size: clamp(3.5rem, 1.4rem + 6.6vw, 8.5rem); font-weight: 800; line-height: .95; letter-spacing: -.035em">The AI Office</h1>
+<p class="rise d2" style="margin: 18px 0 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: clamp(1.75rem, 1.2rem + 2vw, 3.25rem); color: #8FFFEF; line-height: 1.15">Where automation meets accountability.</p>
+<p class="rise d2" style="margin: 26px auto 0; max-width: 720px; font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem); line-height: 1.6; color: rgba(255,255,255,.80)">One boss who wants everything automated. One robot who is happy to oblige. One analyst who keeps asking whether anyone checked the data. Short, sharp episodes about using AI with evidence, not hype.</p>
+<div class="rise d3" style="margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+<a class="pill" href="#episode" style="background: #00BFA6; color: #021F36; font-weight: 600; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-size: 17px; display: inline-flex; align-items: center; gap: 10px">
+<svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><path d="M1 1.5v13L13 8z" fill="#021F36"></path></svg>Episode 01</a>
+<a class="pill glass" href="#cast" style="color: #FFFFFF; font-weight: 600; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-size: 17px; box-shadow: none">Meet the cast</a>
+</div>
+<div class="rise d3 glass" style="position: relative; margin: 64px auto 0; max-width: 1240px; border-radius: 8px; padding: 10px; overflow: hidden">
+<img src="assets/ai-office-cast-clean.webp" alt="The AI Office cast: Mr. Biggs, B.O.T., Ada and Dr. Insight" style="display: block; width: 100%; height: auto; border-radius: 4px">
+<div aria-hidden="true" style="position: absolute; inset: 10px; border-radius: 4px; background: linear-gradient(120deg, rgba(255,255,255,.16), rgba(255,255,255,0) 38%), linear-gradient(to top, rgba(2,31,54,.55), rgba(2,31,54,0) 40%); pointer-events: none"></div>
+</div>
 </section>
 
-<section class="el-wrap el-story" aria-labelledby="el-story-title">
-  <div>
-    <p class="el-kicker">Featured lesson · 13</p>
-    <h2 id="el-story-title">No Data ≠ No Risk</h2>
-    <p>How do we interpret risk when surveillance data are sparse? Explore what empirical Bayesian kriging can estimate between observations and why the uncertainty matters.</p>
-    <p><a class="el-link" href="lessons/13-no-data-not-no-risk.html">Read Lesson 13</a> · <a class="el-link" href="https://www.youtube.com/watch?v=vYiFLvz3ZhM">Watch the explainer on YouTube</a></p>
-  </div>
-  <img src="https://raw.githubusercontent.com/amobionovo/EvidenceLab/main/lessons/13-no-data-not-no-risk/assets/no_data_not_no_risk_thumbnail.jpg" alt="No Data ≠ No Risk, the EvidenceLab Lesson 13 cover" loading="lazy">
+<div aria-hidden="true" style="border-top: 1px solid rgba(255,255,255,.1); border-bottom: 1px solid rgba(255,255,255,.1); overflow: hidden; padding: 18px 0; background: rgba(255,255,255,.03)">
+<div class="track" style="display: flex; gap: 56px; width: max-content; font-size: 22px; font-weight: 600; white-space: nowrap; color: rgba(255,255,255,.72)">
+<span>Automation ≠ Transformation</span><span style="color: #00BFA6">✦</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400">Did anyone check the data?</span><span style="color: #F4B63F">✦</span><span>Evidence over hype</span><span style="color: #00BFA6">✦</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400">Blank cells are data too</span><span style="color: #F4B63F">✦</span>
+<span>Automation ≠ Transformation</span><span style="color: #00BFA6">✦</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400">Did anyone check the data?</span><span style="color: #F4B63F">✦</span><span>Evidence over hype</span><span style="color: #00BFA6">✦</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400">Blank cells are data too</span><span style="color: #F4B63F">✦</span>
+</div>
+</div>
+
+<section id="episode" style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(96px, 9vw, 160px) clamp(16px, 3vw, 48px) 0">
+<div style="display: flex; flex-wrap: wrap; gap: clamp(24px, 3vw, 56px); align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #F4B63F">Episode 01 · Pilot</p>
+<h2 style="margin: 0; font-size: clamp(2.25rem, 1.15rem + 3.4vw, 4.375rem); font-weight: 800; line-height: 1; letter-spacing: -.03em">The Robot That Automated Everything</h2>
+<p style="margin: 22px 0 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 26px; color: #8FFFEF">Automation ≠ Transformation</p>
+<p style="margin: 20px 0 0; font-size: 18px; line-height: 1.6; color: rgba(255,255,255,.80)">Mr. Biggs hands B.O.T. the quarterly report and walks away. The robot delivers in record time. Ada spots the problem nobody else wants to see.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px">
+<span class="glass" style="padding: 8px 16px; border-radius: 999px; box-shadow: none">75 seconds</span>
+<span class="glass" style="padding: 8px 16px; border-radius: 999px; box-shadow: none">3D animation</span>
+<span style="padding: 8px 16px; border-radius: 999px; background: rgba(244,182,63,.16); border: 1px solid rgba(244,182,63,.5); color: #F4B63F">In production</span>
+</div>
+</div>
+<div style="flex: 1.4 1 520px; min-width: 0">
+<div class="glass" style="border-radius: 8px; padding: 10px">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: #04365A">
+<img src="assets/mr-biggs-approved-crop.png" alt="" style="position: absolute; left: 0; bottom: 0; height: 100%; width: auto; opacity: .55">
+<img src="assets/bot-approved-crop.png" alt="" style="position: absolute; right: 0; bottom: 0; height: 100%; width: auto; opacity: .55">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(2,31,54,.94), rgba(2,31,54,.35) 30%, rgba(2,31,54,.15) 60%)"></div>
+<div class="play" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 92px; height: 92px; border-radius: 50%; border: 0; background: #00BFA6; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="28" height="32" viewBox="0 0 14 16"><path d="M2 1.5v13L13 8z" fill="#021F36"></path></svg></div>
+<p style="position: absolute; left: 24px; bottom: 18px; margin: 0; font-size: 15px; color: rgba(255,255,255,.88)">Episode 01 premieres soon on YouTube</p>
+</div>
+</div>
+</div>
+</div>
 </section>
 
-<section class="el-wrap el-story" aria-labelledby="el-special-title">
-  <div>
-    <p class="el-kicker">EvidenceLab Special Features</p>
-    <h2 id="el-special-title">The Illusion of Predictability</h2>
-    <p>What can a precise estimate of an average tell us about the outcome for one person?</p>
-    <a class="el-link" href="special-features/illusion-of-predictability.html">Read the reflection</a>
-  </div>
+<section id="cast" style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(96px, 9vw, 160px) clamp(16px, 3vw, 48px) 0">
+<h2 style="margin: 0; font-size: clamp(2.25rem, 1.15rem + 3.4vw, 4.375rem); font-weight: 800; letter-spacing: -.03em">Meet the <span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400; color: #8FFFEF">office</span></h2>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: clamp(16px, 2vw, 32px)">
+<article class="glass lift" style="border-radius: 8px; overflow: hidden">
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/mr-biggs-approved-crop.png" alt="Mr. Biggs" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Mr. Biggs</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The boss</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">Wants results yesterday, and wants a robot to deliver them.</p></div>
+</article>
+<article class="glass lift" style="border-radius: 8px; overflow: hidden">
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/bot-approved-crop.png" alt="B.O.T." style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">B.O.T.</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The robot</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">Fast, eager and literal. Automates everything it is given.</p></div>
+</article>
+<article class="glass lift" style="border-radius: 8px; overflow: hidden">
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/ada-approved-crop.png" alt="Ada" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Ada</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The analyst</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">The one who asks, every time, whether anyone checked the data.</p></div>
+</article>
+<article class="glass lift" style="border-radius: 8px; overflow: hidden">
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/dr-insight-approved-crop.png" alt="Dr. Insight" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Dr. Insight</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The evidence voice</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">Steps in with the lesson behind the laugh.</p></div>
+</article>
+</div>
 </section>
 
-<div class="el-wrap el-picks">
-  <article class="el-pick">
-    <h3>Beyond the AI Hype</h3>
-    <p class="el-kicker">Automation ≠ Transformation</p>
-    <p>What changes when AI speeds up a broken process? Start with the first essay in the series.</p>
-    <a class="el-link" href="beyond-ai-hype/index.html">Read the series</a>
-  </article>
-  <article class="el-pick el-office">
-    <img src="assets/ai-office-approved-cast.png" alt="The four approved AI Office characters, Mr. Biggs, B.O.T., Ada, and Dr. Insight" width="1672" height="941" loading="lazy">
-    <h3>The AI Office</h3>
-    <p>A workplace comedy about AI, data, and real-world decisions.</p>
-    <a class="el-link" href="originals/the-ai-office/index.html">Meet the cast</a>
-  </article>
+<section id="episodes" style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(96px, 9vw, 160px) clamp(16px, 3vw, 48px) 0">
+<h2 style="margin: 0; font-size: clamp(2.25rem, 1.15rem + 3.4vw, 4.375rem); font-weight: 800; letter-spacing: -.03em">Episodes</h2>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: clamp(16px, 2vw, 32px)">
+<a href="#episode" class="glass lift" style="border-radius: 8px; padding: 30px; text-decoration: none; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px; border-color: rgba(0,191,166,.45)">
+<span style="font-size: 14px; color: #00BFA6; letter-spacing: .1em; text-transform: uppercase">Episode 01</span>
+<span style="font-size: 26px; font-weight: 800; line-height: 1.15">The Robot That Automated Everything</span>
+<span style="color: rgba(255,255,255,.76)">Automation ≠ Transformation · In production</span>
+</a>
+<div class="glass" style="border-radius: 8px; padding: 30px; display: flex; flex-direction: column; gap: 12px; box-shadow: none">
+<span style="font-size: 14px; color: rgba(255,255,255,.72); letter-spacing: .1em; text-transform: uppercase">Episode 02</span>
+<span style="font-size: 26px; font-weight: 800; line-height: 1.15; color: rgba(255,255,255,.76)">Next episode</span>
+<span style="color: rgba(255,255,255,.72)">Coming soon</span>
+</div>
+<div class="glass" style="border-radius: 8px; padding: 30px; display: flex; flex-direction: column; gap: 12px; box-shadow: none">
+<span style="font-size: 14px; color: rgba(255,255,255,.72); letter-spacing: .1em; text-transform: uppercase">Episode 03</span>
+<span style="font-size: 26px; font-weight: 800; line-height: 1.15; color: rgba(255,255,255,.76)">More to come</span>
+<span style="color: rgba(255,255,255,.72)">Coming soon</span>
+</div>
+</div>
+</section>
+
+<section id="explore" style="position: relative; max-width: 1520px; margin: 0 auto; padding: clamp(96px, 9vw, 160px) clamp(16px, 3vw, 48px)">
+<div class="glass" style="border-radius: 8px; padding: clamp(28px, 4vw, 64px); background: linear-gradient(120deg, rgba(255,255,255,.09), rgba(255,255,255,.03) 50%)">
+<p style="margin: 0 0 14px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #8FFFEF">Explore EvidenceLab</p>
+<h2 style="margin: 0; max-width: 900px; font-size: clamp(2rem, 1.1rem + 2.6vw, 3.5rem); font-weight: 800; line-height: 1.05; letter-spacing: -.03em">Laughed at the cartoon? <span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 400; color: #8FFFEF">Get the real lesson.</span></h2>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: clamp(16px, 2vw, 32px)">
+<a href="lessons.html" class="glass lift" style="border-radius: 8px; padding: 32px; text-decoration: none; color: #FFFFFF; display: flex; flex-direction: column; gap: 14px; box-shadow: none">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#00BFA6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 12 3l10 3.5-10 3.5z"></path><path d="M6 8v5c0 1.7 2.7 3 6 3s6-1.3 6-3V8"></path></svg>
+<span style="font-size: 28px; font-weight: 800">Free Lessons</span>
+<span style="color: rgba(255,255,255,.80); line-height: 1.55">Sixteen hands-on lessons in epidemiology, statistics and data science, each with a video and runnable code. Free to use.</span>
+<span style="margin-top: 6px; color: #00BFA6; font-weight: 600">Browse the lessons →</span>
+</a>
+<a href="beyond-ai-hype/index.html" class="glass lift" style="border-radius: 8px; padding: 32px; text-decoration: none; color: #FFFFFF; display: flex; flex-direction: column; gap: 14px; box-shadow: none">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F4B63F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"></path></svg>
+<span style="font-size: 28px; font-weight: 800">Beyond the AI Hype</span>
+<span style="color: rgba(255,255,255,.80); line-height: 1.55">The LinkedIn series that separates what AI can really do from what the headlines promise.</span>
+<span style="margin-top: 6px; color: #F4B63F; font-weight: 600">Read the series →</span>
+</a>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid rgba(255,255,255,.1); background: rgba(1,16,29,.6)">
+<div style="max-width: 1520px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 15px; color: rgba(255,255,255,.76)">
+<p style="margin: 0">EvidenceLab Originals · Created by Dr Amobi Andrew Onovo · Quantium Insights LLC</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<a href="https://quantiuminsights.com/">Quantium Insights</a>
+<a href="lessons.html">Lessons</a>
+<a href="beyond-ai-hype/index.html">Beyond the AI Hype</a>
+<a href="https://www.youtube.com/@DrOnovo007">YouTube</a>
+<a href="https://www.linkedin.com/in/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025/">LinkedIn</a>
+</div>
+</div>
+</footer>
 </div>
 </div>
 ```
-
-
-
