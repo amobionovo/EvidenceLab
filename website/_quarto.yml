@@ -12,7 +12,7 @@ project:
 
 website:
   title: EvidenceLab
-  site-url: https://amobionovo.github.io/EvidenceLab/
+  site-url: https://evidencelab.quantiuminsights.com/
   description: Open lessons in statistics and data science, practical AI commentary, and original animated storytelling.
   navbar:
     background: "#004A7C"
