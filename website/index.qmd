@@ -122,7 +122,7 @@ body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .pag
 <div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Ada</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The analyst</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">The one who asks, every time, whether anyone checked the data.</p></div>
 </article>
 <article class="glass lift" style="border-radius: 8px; overflow: hidden">
-<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/dr-insight-approved-crop.png" alt="Dr. Insight" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/dr-insight-v2-crop.png" alt="Dr. Insight" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
 <div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Dr. Insight</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The evidence voice</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">Steps in with the lesson behind the laugh.</p></div>
 </article>
 </div>
