@@ -95,7 +95,7 @@ body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .pag
 <div class="glass" style="border-radius: 8px; padding: 10px">
 <div style="position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: #04365A">
 <img src="assets/mr-biggs-approved-crop.png" alt="" style="position: absolute; left: 0; bottom: 0; height: 100%; width: auto; opacity: .55">
-<img src="assets/bot-approved-crop.png" alt="" style="position: absolute; right: 0; bottom: 0; height: 100%; width: auto; opacity: .55">
+<img src="assets/bot-v2-crop.png" alt="" style="position: absolute; right: 0; bottom: 0; height: 100%; width: auto; opacity: .55">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(2,31,54,.94), rgba(2,31,54,.35) 30%, rgba(2,31,54,.15) 60%)"></div>
 <div class="play" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 92px; height: 92px; border-radius: 50%; border: 0; background: #00BFA6; cursor: pointer; display: flex; align-items: center; justify-content: center">
 <svg aria-hidden="true" width="28" height="32" viewBox="0 0 14 16"><path d="M2 1.5v13L13 8z" fill="#021F36"></path></svg></div>
@@ -114,11 +114,11 @@ body:has(.elx) #quarto-content, body:has(.elx) main.content, body:has(.elx) .pag
 <div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Mr. Biggs</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The boss</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">Wants results yesterday, and wants a robot to deliver them.</p></div>
 </article>
 <article class="glass lift" style="border-radius: 8px; overflow: hidden">
-<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/bot-approved-crop.png" alt="B.O.T." style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/bot-v2-crop.png" alt="B.O.T." style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
 <div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">B.O.T.</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The robot</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">Fast, eager and literal. Automates everything it is given.</p></div>
 </article>
 <article class="glass lift" style="border-radius: 8px; overflow: hidden">
-<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/ada-approved-crop.png" alt="Ada" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="aspect-ratio: 4 / 4.4; overflow: hidden; background: #04365A"><img src="assets/ada-v2-crop.png" alt="Ada" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
 <div style="padding: 22px 24px 26px"><h3 style="margin: 0; font-size: 24px; font-weight: 800">Ada</h3><p style="margin: 4px 0 0; color: #F4B63F; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">The analyst</p><p style="margin: 12px 0 0; color: rgba(255,255,255,.78); line-height: 1.55">The one who asks, every time, whether anyone checked the data.</p></div>
 </article>
 <article class="glass lift" style="border-radius: 8px; overflow: hidden">
