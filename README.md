@@ -19,6 +19,14 @@ Each lesson combines:
 Created by **Dr. Amobi Andrew Onovo, PhD, MPH**  
 Epidemiology | Data Science | AI for Global Health
 
+## Lesson 16: What would make you stay?
+
+Discrete choice experiments, Part 1. Would you return to an outbreak response for a 25% bonus, an extra week of paid leave, or neither? See how changing one feature of an offer helps estimate what matters most to health workers.
+
+[Explore Lesson 16](lessons/16-discrete-choice-experiments/README.md) · [Watch on YouTube](https://youtu.be/O-nA-cYHu_0)
+
+[![EvidenceLab #16: What would make you stay?](lessons/16-discrete-choice-experiments/thumbnail.jpg)](https://youtu.be/O-nA-cYHu_0)
+
 ## Lesson 15: If the t-test doesn't fit, what do you do?
 
 Parametric and nonparametric tests on real data: the World Happiness Report 2026 ranked 147 countries and territories, and none of the 41 African entries made the global top 30. Compare Welch's t-test with the Mann–Whitney U test, read published 95% confidence intervals, and see when a paired design changes the test.
@@ -285,6 +293,7 @@ For a local Jupyter environment, install the lesson dependencies with `pip insta
 | 13 | No Data ≠ No Risk | [Infographic, explainer, and research context](lessons/13-no-data-not-no-risk/README.md) |
 | 14 | The Experiment Paradox | [Infographic, 4K explainer, and Colab notebook](lessons/14-experiment-paradox/README.md) |
 | 15 | Parametric and Nonparametric Tests | [Infographic, 4K explainer, and Colab notebook](lessons/15-parametric-nonparametric/README.md) |
+| 16 | Discrete Choice Experiments (Part 1) | [YouTube explainer and DCE resources](lessons/16-discrete-choice-experiments/README.md) |
 
 Future lessons can follow the same numbered folder structure under `lessons/`.
 
