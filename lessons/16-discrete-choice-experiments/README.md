@@ -15,7 +15,7 @@ Discrete choice experiments, Part 1. You have finished a rotation supporting an 
 
 The offers are hypothetical and for teaching. The pilot is an independent proposal by Dr. Amobi Andrew Onovo. A DCE estimates stated preferences, so a pilot is needed to learn whether more health workers actually stay.
 
-Part 2 will use simulated data in Google Colab to estimate preferences, compare incentive packages and predict choice probabilities.
+[Part 2](../17-discrete-choice-experiments-part-2/README.md) uses simulated data in Google Colab to estimate preferences, compare incentive packages and predict choice probabilities.
 
 ## Resources
 

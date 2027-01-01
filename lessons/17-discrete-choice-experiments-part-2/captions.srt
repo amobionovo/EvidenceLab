@@ -1,0 +1,683 @@
+1
+00:00:00,300 --> 00:00:06,023
+Imagine you have just been offered a
+teaching position in a rural community.
+
+2
+00:00:06,296 --> 00:00:12,619
+One school year. The same school. The same
+base salary. The same working conditions.
+
+3
+00:00:12,799 --> 00:00:15,000
+But you have a choice.
+
+4
+00:00:15,260 --> 00:00:20,834
+A bonus worth 25% of
+your annual base salary.
+
+5
+00:00:20,934 --> 00:00:23,673
+Or free housing near the school.
+
+6
+00:00:23,773 --> 00:00:26,725
+You could also decline both offers.
+
+7
+00:00:26,905 --> 00:00:28,355
+Which would you choose?
+
+8
+00:00:31,341 --> 00:00:34,487
+Now imagine the bonus drops to 10%.
+
+9
+00:00:34,747 --> 00:00:38,475
+The housing offer
+remains exactly the same.
+
+10
+00:00:38,671 --> 00:00:40,214
+Would you change your mind?
+
+11
+00:00:41,714 --> 00:00:45,549
+What if I told you that more
+teachers might choose housing,
+
+12
+00:00:45,569 --> 00:00:49,609
+yet fewer might be willing to
+accept the teaching position?
+
+13
+00:00:54,909 --> 00:00:57,219
+In our simulated study of 600 teachers,
+
+14
+00:00:57,239 --> 00:01:03,369
+the predicted share choosing housing
+increased from 41.5% to 47.7%.
+
+15
+00:01:03,549 --> 00:01:06,165
+At first glance, that sounds encouraging.
+
+16
+00:01:06,433 --> 00:01:08,261
+But look at the third option.
+
+17
+00:01:08,521 --> 00:01:15,211
+The proportion declining both offers
+also increased, from 32% to 36.8%.
+
+18
+00:01:15,471 --> 00:01:22,945
+Overall willingness to accept the teaching
+position actually fell, from 68% to 63.2%.
+
+19
+00:01:23,445 --> 00:01:26,310
+Imagine presenting only the
+housing figures to a Ministry
+
+20
+00:01:26,330 --> 00:01:29,926
+of Education deciding which
+recruitment incentive to fund.
+
+21
+00:01:30,026 --> 00:01:32,580
+What important information
+would be missing?
+
+22
+00:01:33,780 --> 00:01:39,927
+A Discrete Choice Experiment, or DCE, is a
+research method that asks people to choose
+
+23
+00:01:39,947 --> 00:01:44,613
+between hypothetical alternatives with
+systematically varying characteristics.
+
+24
+00:01:45,007 --> 00:01:47,767
+By examining repeated choices,
+researchers can estimate
+
+25
+00:01:47,787 --> 00:01:51,848
+which features people value and the
+tradeoffs they are willing to make.
+
+26
+00:01:52,344 --> 00:01:57,138
+Each characteristic is an attribute.
+Here, a financial bonus.
+
+27
+00:01:57,238 --> 00:02:02,595
+Each value it can take is a level.
+Zero, ten or twenty-five percent.
+
+28
+00:02:02,695 --> 00:02:04,883
+A complete package is an alternative.
+
+29
+00:02:04,903 --> 00:02:08,206
+And the alternatives shown
+together form a choice set.
+
+30
+00:02:08,546 --> 00:02:12,750
+Ask people what matters, and they
+may tell you everything does.
+
+31
+00:02:12,770 --> 00:02:16,723
+Ask them to choose, and they
+show you what they would give up.
+
+32
+00:02:17,063 --> 00:02:21,326
+Our research question. Which combination
+of incentives could improve willingness
+
+33
+00:02:21,346 --> 00:02:26,446
+to accept rural teaching positions,
+within a realistic government budget?
+
+34
+00:02:26,946 --> 00:02:32,150
+We follow five stages, adapted
+from the joint guide by WHO,
+
+35
+00:02:32,170 --> 00:02:36,327
+the World Bank and USAID's CapacityPlus.
+
+36
+00:02:36,587 --> 00:02:41,080
+Stage one. Identify the
+attributes and set their levels.
+
+37
+00:02:41,377 --> 00:02:44,712
+Begin by listening.
+In interviews and focus groups,
+
+38
+00:02:44,732 --> 00:02:47,917
+teachers describe what
+shapes their decisions.
+
+39
+00:02:48,017 --> 00:02:51,846
+A comment about finding a place
+to live becomes an attribute,
+
+40
+00:02:51,866 --> 00:02:57,514
+housing support, with two levels.
+None, or free housing nearby.
+
+41
+00:02:57,614 --> 00:03:02,029
+Pay becomes a bonus of zero,
+ten or twenty-five percent.
+
+42
+00:03:02,049 --> 00:03:07,891
+Time to study becomes zero
+or five paid study days.
+
+43
+00:03:08,611 --> 00:03:12,737
+Stage two. Design the experiment
+and build the choice sets.
+
+44
+00:03:12,837 --> 00:03:15,547
+Three attributes give
+twelve possible offers,
+
+45
+00:03:15,567 --> 00:03:20,949
+and sixty-six possible pairs.
+Far too many for one person.
+
+46
+00:03:21,049 --> 00:03:26,408
+So we remove the pairs where one offer
+is at least as good on every feature.
+
+47
+00:03:26,428 --> 00:03:29,252
+That leaves twenty-four real tradeoffs.
+
+48
+00:03:29,352 --> 00:03:32,914
+We then compare two thousand
+candidate designs, and keep two
+
+49
+00:03:32,934 --> 00:03:38,357
+blocks of eight tasks. A strong design,
+though not a proven best one.
+
+50
+00:03:38,899 --> 00:03:42,621
+And every task includes a
+realistic way to say no.
+
+51
+00:03:43,273 --> 00:03:47,517
+Stage three. Develop, pretest
+and administer the survey.
+
+52
+00:03:47,766 --> 00:03:52,761
+Ask respondents to think aloud.
+Fix confusing wording. Then pilot it.
+
+53
+00:03:52,861 --> 00:03:58,130
+A real study also needs ethical review,
+informed consent and a sampling plan.
+
+54
+00:03:58,230 --> 00:04:02,789
+Our six hundred is a teaching example,
+not a recommended sample size.
+
+55
+00:04:03,225 --> 00:04:06,261
+Stage four. Enter and check the data.
+
+56
+00:04:06,361 --> 00:04:10,446
+Link every person to every task,
+and to each option they saw.
+
+57
+00:04:10,466 --> 00:04:13,659
+A completed task has exactly one choice.
+
+58
+00:04:14,093 --> 00:04:16,746
+And choosing neither is not missing data.
+
+59
+00:04:16,766 --> 00:04:21,238
+Declining both offers is an answer.
+Skipping the question is not.
+
+60
+00:04:21,658 --> 00:04:25,731
+Stage five. Analyse and
+interpret the responses.
+
+61
+00:04:25,831 --> 00:04:29,811
+Estimate how each feature affects
+choices, show the uncertainty,
+
+62
+00:04:29,831 --> 00:04:33,401
+and compare packages a ministry
+could actually deliver.
+
+63
+00:04:33,901 --> 00:04:35,810
+Now, let's open the notebook.
+
+64
+00:04:35,990 --> 00:04:38,864
+It contains two simulated studies.
+
+65
+00:04:38,884 --> 00:04:44,176
+600 teachers and 600 health workers.
+No real people were surveyed.
+
+66
+00:04:44,582 --> 00:04:47,902
+Each simulated person answers
+eight tasks for modelling,
+
+67
+00:04:47,922 --> 00:04:52,114
+and one more that we hold
+back to check the predictions.
+
+68
+00:04:52,454 --> 00:04:56,892
+Suppose a teacher sees this
+card, and chooses housing.
+
+69
+00:04:57,072 --> 00:05:02,026
+In the dataset, one card becomes
+three rows, one for each option.
+
+70
+00:05:02,046 --> 00:05:06,871
+The option chosen is coded one.
+The others are coded zero.
+
+71
+00:05:07,371 --> 00:05:11,435
+Steps one to ten build
+and check that dataset.
+
+72
+00:05:11,535 --> 00:05:15,674
+We planted realistic
+problems. Duplicate rows,
+
+73
+00:05:15,694 --> 00:05:21,538
+skipped choices, corrupted cards
+and impossible response times.
+
+74
+00:05:21,718 --> 00:05:26,239
+When something looks unusual,
+do not simply delete it. Flag it.
+
+75
+00:05:26,259 --> 00:05:31,200
+Investigate it. Justify your
+decision. And document it.
+
+76
+00:05:31,460 --> 00:05:35,615
+A person who keeps choosing neither
+may be telling you something important.
+
+77
+00:05:36,195 --> 00:05:38,477
+Every offer has characteristics that
+
+78
+00:05:38,497 --> 00:05:41,954
+contribute to how attractive
+it is to an individual.
+
+79
+00:05:42,054 --> 00:05:45,941
+Some of those characteristics
+are observed by the researcher.
+
+80
+00:05:45,961 --> 00:05:48,995
+Other influences remain unobserved.
+
+81
+00:05:49,312 --> 00:05:51,302
+This is random utility.
+
+82
+00:05:51,322 --> 00:05:56,943
+The appeal of an offer is the part we
+can measure, plus the part we cannot.
+
+83
+00:05:57,283 --> 00:06:02,186
+A conditional logit model turns
+that appeal into probabilities.
+
+84
+00:06:02,206 --> 00:06:06,773
+The stronger an offer is,
+relative to the others on the card,
+
+85
+00:06:06,793 --> 00:06:09,150
+the larger its predicted share.
+
+86
+00:06:09,490 --> 00:06:13,509
+Here are the teacher estimates.
+Housing has the largest one,
+
+87
+00:06:13,529 --> 00:06:20,295
+followed by the 25% bonus. The
+bars show 95% confidence intervals.
+
+88
+00:06:20,559 --> 00:06:23,666
+A coefficient is not a percentage point.
+
+89
+00:06:23,686 --> 00:06:27,547
+So we convert the estimates
+into predicted shares.
+
+90
+00:06:27,772 --> 00:06:30,652
+And because each person
+answers several tasks,
+
+91
+00:06:30,672 --> 00:06:33,591
+we cluster the uncertainty by respondent.
+
+92
+00:06:33,931 --> 00:06:41,077
+Then we test the model on the task it
+never saw. It predicted 47.7% for housing.
+
+93
+00:06:41,097 --> 00:06:46,287
+The simulated teachers
+chose it 43.5% of the time.
+
+94
+00:06:46,467 --> 00:06:52,437
+The direction held, but the size was
+overstated. That is why we check.
+
+95
+00:06:52,808 --> 00:06:56,648
+The model also assumes that
+when one offer weakens,
+
+96
+00:06:56,668 --> 00:06:59,523
+its share flows to the
+others in proportion.
+
+97
+00:06:59,543 --> 00:07:04,180
+Mixed logit and latent
+class models can relax that.
+
+98
+00:07:04,760 --> 00:07:07,994
+In Part One, I asked whether you
+would accept another outbreak
+
+99
+00:07:08,014 --> 00:07:13,666
+response rotation for a financial bonus
+or an additional week of paid leave.
+
+100
+00:07:13,926 --> 00:07:16,306
+A reader raised an important question.
+
+101
+00:07:16,326 --> 00:07:20,408
+How do we know whether people will
+actually do what they say they will do?
+
+102
+00:07:21,072 --> 00:07:25,639
+We will come back to that. First,
+the offers. Safety protections,
+
+103
+00:07:25,659 --> 00:07:31,730
+training, safe staffing and scheduled
+rest stay fixed in every one.
+
+104
+00:07:31,750 --> 00:07:34,134
+They are never incentives.
+
+105
+00:07:34,474 --> 00:07:37,905
+In our second simulation, the
+financial bonus and additional
+
+106
+00:07:37,925 --> 00:07:43,531
+paid leave were almost equally
+popular when the bonus was 25%.
+
+107
+00:07:43,791 --> 00:07:48,833
+When the bonus fell to 10%,
+interest in paid leave increased.
+
+108
+00:07:48,853 --> 00:07:52,985
+But so did the proportion
+declining the additional rotation.
+
+109
+00:07:53,581 --> 00:08:00,971
+Averages can also hide people. At 25%,
+leave drew about 41% of caregivers,
+
+110
+00:08:00,991 --> 00:08:07,366
+and 27% of everyone else. We built
+that difference into the simulation.
+
+111
+00:08:07,386 --> 00:08:10,455
+In a real study, you have to look for it.
+
+112
+00:08:11,035 --> 00:08:14,948
+So what should a ministry
+do with results like these?
+
+113
+00:08:15,128 --> 00:08:20,847
+In steps sixteen to eighteen, you change
+an offer and the predictions update.
+
+114
+00:08:20,867 --> 00:08:24,684
+You compare the costs,
+and export the results.
+
+115
+00:08:24,887 --> 00:08:30,138
+In our example, the 25% menu
+sits just inside the budget.
+
+116
+00:08:30,158 --> 00:08:34,976
+The 10% menu costs less,
+but more people walk away.
+
+117
+00:08:35,300 --> 00:08:37,908
+So weigh more than popularity.
+
+118
+00:08:37,928 --> 00:08:44,352
+Consider cost, feasibility, equity,
+and whether the policy can last.
+
+119
+00:08:44,612 --> 00:08:49,856
+Then pilot the most promising package,
+alongside usual recruitment.
+
+120
+00:08:50,382 --> 00:08:53,886
+A model may predict what
+people select in a survey.
+
+121
+00:08:54,066 --> 00:08:58,157
+A field pilot helps us discover
+whether they accept the offer,
+
+122
+00:08:58,177 --> 00:09:01,323
+start the assignment and
+remain in the position.
+
+123
+00:09:01,634 --> 00:09:03,314
+And a credible evaluation helps
+
+124
+00:09:03,334 --> 00:09:07,523
+us determine what difference
+the policy actually made.
+
+125
+00:09:07,943 --> 00:09:12,007
+Stated preference is not
+the same as actual uptake.
+
+126
+00:09:13,507 --> 00:09:17,897
+If you are planning a master's
+or doctoral thesis and want
+
+127
+00:09:17,917 --> 00:09:22,081
+your research to inform national
+policy, a Discrete Choice
+
+128
+00:09:22,101 --> 00:09:26,530
+Experiment could be a powerful
+addition to your research toolkit.
+
+129
+00:09:26,710 --> 00:09:31,214
+Whether you work in education,
+healthcare, agriculture,
+
+130
+00:09:31,234 --> 00:09:37,836
+transportation, energy or financial
+services, the principle remains the same.
+
+131
+00:09:38,185 --> 00:09:40,987
+Understand the choices people face.
+
+132
+00:09:41,154 --> 00:09:44,557
+Measure the tradeoffs
+they are willing to make.
+
+133
+00:09:44,806 --> 00:09:49,330
+And test whether those
+preferences translate into action.
+
+134
+00:09:49,750 --> 00:09:53,103
+I have prepared a practical
+Google Colab masterclass
+
+135
+00:09:53,123 --> 00:09:58,123
+that takes you through two
+complete simulated studies,
+
+136
+00:09:58,143 --> 00:10:02,689
+from designing the choice sets
+to interpreting the results.
+
+137
+00:10:02,869 --> 00:10:09,637
+You can change the offers, run the models
+and explore your own policy scenarios.
+
+138
+00:10:09,817 --> 00:10:14,144
+The notebook and methodological
+guide are linked in the description.
+
+139
+00:10:15,144 --> 00:10:19,664
+Now, back to our original question.
+When the bonus dropped to 10%,
+
+140
+00:10:19,684 --> 00:10:24,387
+would you take the bonus, choose
+housing or walk away altogether?
+
+141
+00:10:25,287 --> 00:10:27,005
+Tell me in the comments.
+
+142
+00:10:27,403 --> 00:10:31,200
+Follow Dr. Amobi Andrew Onovo for more.
+
+143
+00:10:31,747 --> 00:10:36,837
+This is EvidenceLab. See it.
+Understand it. Run it.
