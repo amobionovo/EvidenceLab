@@ -2,11 +2,13 @@
 
 Discrete choice experiments, Part 2. You are offered a teaching post at a rural school for one year. Would you take a bonus worth 25% of your annual base pay, free housing near the school, or decline both? Now the bonus drops to 10%. Would you change your mind?
 
-[Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/17-discrete-choice-experiments-part-2/EvidenceLab_17_Discrete_Choice_Experiments.ipynb) · [View the notebook](EvidenceLab_17_Discrete_Choice_Experiments.ipynb) · [Watch on YouTube](https://youtu.be/J7aeUhZblDI) · [Sample questionnaire](https://docs.google.com/document/d/1H7BgVcTSWZMyvMSjSEBbMUMYNExxSqAk/edit) · [Captions](captions.srt)
+[Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/17-discrete-choice-experiments-part-2/EvidenceLab_17_Discrete_Choice_Experiments.ipynb) · [View the notebook](EvidenceLab_17_Discrete_Choice_Experiments.ipynb) · [Watch on YouTube](https://youtu.be/J7aeUhZblDI) · [Download the native 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-17-discrete-choice-experiments-part-2/EvidenceLab_17_Masterclass_4K_v3.mp4) · [Sample questionnaire](https://docs.google.com/document/d/1H7BgVcTSWZMyvMSjSEBbMUMYNExxSqAk/edit) · [Captions](captions.srt)
 
 [![EvidenceLab #17: Bonus or housing? Or walk away?](thumbnail.jpg)](https://youtu.be/J7aeUhZblDI)
 
 In Colab, select **Runtime → Run all**. The notebook creates the data, fits the model and draws the charts. All 18 steps are explained in plain language, and no Python experience is needed.
+
+If Colab reports **Too many sessions**, select **Manage sessions**, terminate a runtime you no longer need, and try **Runtime → Run all** again.
 
 ## Look at Option C
 
@@ -37,7 +39,7 @@ A choice experiment records what people say they would choose. A field pilot sho
 
 ## Free research toolkit
 
-- **Explainer:** [Bonus or Housing? How Discrete Choice Experiments Shape Policy](https://youtu.be/J7aeUhZblDI) (10:40)
+- **Explainer:** [Bonus or Housing? How Discrete Choice Experiments Shape Policy](https://youtu.be/J7aeUhZblDI) (10:40), or [download it in 4K](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-17-discrete-choice-experiments-part-2/EvidenceLab_17_Masterclass_4K_v3.mp4)
 - **Notebook:** [Google Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/17-discrete-choice-experiments-part-2/EvidenceLab_17_Discrete_Choice_Experiments.ipynb)
 - **Sample questionnaire:** [Google Doc](https://docs.google.com/document/d/1H7BgVcTSWZMyvMSjSEBbMUMYNExxSqAk/edit) or [Word file](sample_questionnaire.docx). Adapt and pretest it for your own research.
 - **User guide:** [WHO, World Bank and CapacityPlus (2012)](https://www.capacityplus.org/files/resources/discrete-choice-experiment-user-guide.pdf). Start with Section 1.2.

@@ -23,7 +23,7 @@ Epidemiology | Data Science | AI for Global Health
 
 Discrete choice experiments, Part 2. When the bonus for a rural teaching post drops from 25% to 10%, more simulated teachers choose free housing, yet fewer are willing to take the post. Follow five stages from focus groups to a conditional logit model, then change the bonus yourself.
 
-[Explore Lesson 17](lessons/17-discrete-choice-experiments-part-2/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/17-discrete-choice-experiments-part-2/EvidenceLab_17_Discrete_Choice_Experiments.ipynb) · [Watch on YouTube](https://youtu.be/J7aeUhZblDI) · [Get the sample questionnaire](https://docs.google.com/document/d/1H7BgVcTSWZMyvMSjSEBbMUMYNExxSqAk/edit)
+[Explore Lesson 17](lessons/17-discrete-choice-experiments-part-2/README.md) · [Open in Colab](https://colab.research.google.com/github/amobionovo/EvidenceLab/blob/main/lessons/17-discrete-choice-experiments-part-2/EvidenceLab_17_Discrete_Choice_Experiments.ipynb) · [Watch on YouTube](https://youtu.be/J7aeUhZblDI) · [Download the 4K explainer](https://github.com/amobionovo/EvidenceLab/releases/download/lesson-17-discrete-choice-experiments-part-2/EvidenceLab_17_Masterclass_4K_v3.mp4) · [Get the sample questionnaire](https://docs.google.com/document/d/1H7BgVcTSWZMyvMSjSEBbMUMYNExxSqAk/edit)
 
 [![EvidenceLab #17: Bonus or housing? Or walk away?](lessons/17-discrete-choice-experiments-part-2/thumbnail.jpg)](https://youtu.be/J7aeUhZblDI)
 
@@ -304,7 +304,7 @@ For a local Jupyter environment, install the lesson dependencies with `pip insta
 | 14 | The Experiment Paradox | [Infographic, 4K explainer, and Colab notebook](lessons/14-experiment-paradox/README.md) |
 | 15 | Parametric and Nonparametric Tests | [Infographic, 4K explainer, and Colab notebook](lessons/15-parametric-nonparametric/README.md) |
 | 16 | Discrete Choice Experiments (Part 1) | [YouTube explainer and DCE resources](lessons/16-discrete-choice-experiments/README.md) |
-| 17 | Discrete Choice Experiments (Part 2) | [Explainer, Colab notebook, sample questionnaire, and infographic](lessons/17-discrete-choice-experiments-part-2/README.md) |
+| 17 | Discrete Choice Experiments (Part 2) | [Infographic, 4K explainer, Colab notebook, and sample questionnaire](lessons/17-discrete-choice-experiments-part-2/README.md) |
 
 Future lessons can follow the same numbered folder structure under `lessons/`.
 
